@@ -1,0 +1,8 @@
+{
+  "name": "흑석노래방 안내",
+  "short_name": "흑석노래방",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#101915",
+  "theme_color": "#172922"
+}
